@@ -1,0 +1,7 @@
+{
+  "name": "FoundIt! Campus",
+  "description": "A streamlined Lost & Found platform for university campuses. Easily report lost items, post found belongings, and connect with owners securely and anonymously.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
